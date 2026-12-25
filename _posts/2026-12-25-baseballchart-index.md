@@ -98,4 +98,4 @@ published: true
 
 **베이스볼차트 지수는 「누가 더 잘했나」가 아니라 「누가 자기 시대에서 더 두드러졌나」를 보여 줍니다.**
 
-[3D 차트에서 두 선수 비교하기](https://baseballchart.kr/3d?axes=hr-so-bb&id=82420-95436)
+[3D 차트에서 두 선수 비교하기](https://baseballchart.kr/3d?axes=hrindex-soindex-bbindex&id=82420-95436)
