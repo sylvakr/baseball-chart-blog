@@ -12,5 +12,15 @@
     </main>
 
     {% include footer.html %}
+
+    <script>
+      // 우리 화면으로 가는 링크는 이미 열린 그 화면의 탭으로 간다. 글에는 평범한 링크만 쓰면 된다. 이름은 앱과 같다(bc-<화면>).
+      if (!window.name) window.name = 'bc-blog';
+      for (const a of document.querySelectorAll('main a[href]')) {
+        if (!/^(www\.)?baseballchart\.kr$/.test(a.hostname)) continue;
+        const screen = /^\/(draft|transfers|managers|3d)\/?$/.exec(a.pathname);
+        a.target = screen ? 'bc-' + screen[1] : 'bc-app';
+      }
+    </script>
   </body>
 </html>
