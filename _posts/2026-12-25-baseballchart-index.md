@@ -17,9 +17,9 @@ published: true
 
 이런 숫자가 필요한 까닭은 시대마다 야구가 달랐기 때문입니다. 한 경기에 나온 홈런은 두 팀을 합쳐 이만수가 뛰던 1987년에 1.0개였고, 이승엽이 54홈런을 친 1999년에는 2.4개였습니다. 홈런이 귀하던 해의 20개와 흔하던 해의 20개는 같은 20개가 아닙니다.
 
-![연도별 KBO 리그 경기당 홈런 수, 1982~2026년. 1987년 1.0개, 1999년 2.4개](/assets/images/2026-12-25-baseballchart-index-hr-trend.png)
+<iframe src="https://baseballchart.kr/embed/omke4sdv" title="연도별 KBO 리그 경기당 홈런 수, 1982~2026년. 1987년 1.0개, 1999년 2.4개" width="100%" height="450" style="border:0;background:#C3D7E3" loading="lazy" allowfullscreen></iframe>
 
-위 차트는 [차트만들기](https://baseballchart.kr)에 「연도별 리그 경기당 홈런 수 추이」라고 물으면 나옵니다.
+위 차트는 [차트만들기](https://baseballchart.kr)에 「연도별 리그 경기당 홈런 수 추이」라고 물으면 나옵니다. 점을 짚으면 그해의 값이 보입니다.
 
 이제 두 선수를 비교해 보겠습니다. 선수마다 타석에 선 횟수가 다르므로, 선수를 비교할 때는 경기당이 아니라 타석당 홈런을 씁니다.
 
