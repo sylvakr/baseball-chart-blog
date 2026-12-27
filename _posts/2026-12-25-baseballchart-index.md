@@ -86,7 +86,7 @@ published: true
 
 ## 믿어도 되나
 
-**새로 발명한 방식이 아닙니다.** 미국의 야구 통계 사이트들이 쓰는 방식입니다.
+**새로 발명한 방식이 아닙니다.** 미국의 야구 통계 사이트들이 쓰는 방식입니다. 계산 방식으로 보면 우리 베이스볼차트 지수는 팬그래프의 `K%+` 같은 「플러스 스탯」과 같은 꼴입니다.
 
 - [팬그래프의 플러스 스탯](https://blogs.fangraphs.com/fangraphs-spotlight-plus-stats/)은 「선수의 비율 ÷ 리그 평균 × 100」으로 계산합니다. 120은 평균보다 20% 높다는 뜻이고, 시대가 다른 선수를 비교할 때 특히 쓸모 있다고 소개합니다.
 - [MLB.com의 OPS+](https://www.mlb.com/glossary/advanced-stats/on-base-plus-slugging-plus)도 리그 평균이 100입니다.
