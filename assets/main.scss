@@ -108,15 +108,3 @@ h2, h3 {
     vertical-align: middle;
   }
 }
-
-// 「차트만들기」 — 서비스 이름을 겸하므로 굵기 500, 누를 수 있는 홈임을 호버로 알린다(색 진하게 + 밑줄).
-// 구운 화면 셋의 .home-label 과 같은 값이다.
-.home-label {
-  color: #6B7280;
-  font-weight: 500;
-}
-.nav-logo:hover .home-label {
-  color: #111111;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}

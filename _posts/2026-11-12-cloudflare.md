@@ -4,7 +4,7 @@ title: "[기술노트] Cloudflare 제거"
 sticky: false
 hidden: false
 ---
-저희 베이스볼차트(BaseballChart.kr)는 서버 1대입니다. 사용자가 대부분 국내라서 서버는 당연히 국내에 있습니다. 2 vCPU + 1G 램으로 구성된 저가형 서비스인 AWS Lightsail입니다.  
+저희 베이스볼차트(baseballchart.kr)는 서버 1대입니다. 사용자가 대부분 국내라서 서버는 당연히 국내에 있습니다. 2 vCPU + 1G 램으로 구성된 저가형 서비스인 AWS Lightsail입니다.  
 
 그리고 앞단에 CDN으로 Cloudflare를 두었습니다. 물론 Cloudflare 프리 요금제라 추가 비용은 없습니다. CDN을 둔 이유는 AI 추천이었습니다. DDoS 공격이나 악의적으로 스크립트를 만들어서 짧은 시간에 반복해서 차트 그리기를 누르는 것까지 막아 줄 거라 기대했습니다. 그리고 서버 IP를 감추는 보안상 이점이 있습니다. 그래서 모든 유입은 Cloudflare를 통해서만 가능하게 하려고 Cloudflare IP 대역이 아닌 곳에서의 접속은 nginx 단에서 막았습니다.  
 
