@@ -97,3 +97,12 @@ footer {
     font-size: .8rem;
   }
 }
+
+// 폰에서는 좌우 여백을 줄여 목록의 날짜와 제목이 한 줄에 들어가게 한다. 제목 크기는 그대로다.
+@media (max-width: 599px) {
+  .container,
+  main,
+  .nav-container {
+    width: calc(100% - 28px);
+  }
+}

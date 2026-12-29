@@ -21,6 +21,11 @@
         const screen = /^\/(draft|transfers|managers|3d)\/?$/.exec(a.pathname);
         a.target = screen ? 'bc-' + screen[1] : 'bc-app';
       }
+      // 폰은 예외다. 아이폰 Safari 는 「<」로 닫은 이름 붙은 탭을 다시 열지 못해, 누를 때 이름 없는 새 탭으로 바꾼다(2026-12-29).
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a[target^="bc-"]');
+        if (a && matchMedia('(hover: none)').matches && Math.min(screen.width, screen.height) <= 480) a.target = '_blank';
+      }, true);
     </script>
   </body>
 </html>

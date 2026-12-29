@@ -21,6 +21,10 @@
     flex-wrap: wrap;
     gap: 1rem;
     margin-bottom: .5rem;
+
+    @media (max-width: 599px) {
+      column-gap: .6rem;
+    }
   }
 
   &-pinned {
