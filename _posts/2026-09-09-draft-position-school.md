@@ -2,7 +2,7 @@
 layout: post
 title: "숫자는 KBO 그대로, 글자는 그렇지 않습니다"
 sticky: false
-hidden: false
+published: true
 ---
 <sub>최종 수정 2026-11-23 16:55 KST</sub>
 

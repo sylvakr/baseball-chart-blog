@@ -2,7 +2,7 @@
 layout: post
 title: "앞으로의 계획"
 sticky: false
-hidden: true
+published: false
 ---
 
 ## 2026년 데이터 업데이트 계획

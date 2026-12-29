@@ -2,7 +2,7 @@
 layout: post
 title: "기본 사용법"
 sticky: true
-hidden: true
+published: true
 ---
 ##  슬라이더
 

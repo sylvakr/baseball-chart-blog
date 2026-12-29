@@ -2,7 +2,7 @@
 layout: post
 title: 사용자 프롬프트 예제
 sticky: false
-hidden: true
+published: false
 ---
 
 ## 타자

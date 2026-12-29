@@ -2,7 +2,7 @@
 layout: post
 title: "이 사이트 기록은 KBO 기록실과 같은가"
 sticky: false
-hidden: false
+published: true
 ---
 <sub>최종 수정 2026-11-23 17:11 KST</sub>
 

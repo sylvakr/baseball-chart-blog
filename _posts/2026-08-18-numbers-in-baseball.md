@@ -2,7 +2,7 @@
 layout: post
 title: "야구에서 다루는 숫자"
 sticky: false
-hidden: false
+published: true
 ---
 ## 누적(Count) 스탯 vs 비율(Rate) 스탯
 

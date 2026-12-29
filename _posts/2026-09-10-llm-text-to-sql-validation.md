@@ -2,7 +2,7 @@
 layout: post
 title: "[기술노트] LLM이 만든 SQL은 조용히 틀립니다"
 sticky: false
-hidden: false
+published: true
 ---
 최종 수정 2026-11-23 16:17 KST
 

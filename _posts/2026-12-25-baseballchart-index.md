@@ -2,7 +2,6 @@
 layout: post
 title: 이만수와 이승엽, 누가 더 대단한 홈런 타자였을까
 sticky: false
-hidden: false
 published: true
 ---
 타석당 홈런은 이승엽이 더 많습니다. 그런데 [3D 차트](https://baseballchart.kr/3d)의 홈런 지수 축에서는 이만수가 더 위에 있습니다. 3D 차트가 타석당 홈런을 그대로 쓰지 않고 **지수**로 바꿔서 비교하기 때문입니다.
